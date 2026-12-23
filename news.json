@@ -1,109 +1,175 @@
 {
- "updated": "2026-12-23T10:04:52Z",
+ "updated": "2026-12-23T17:20:21Z",
  "en": [
   {
-   "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
-   "time": "2026-12-23T10:00:00Z"
+   "title": "Morgan Stanley Says Quantum Risk Doesn’t Break Bitcoin",
+   "source": "Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qQ0J2aWJZbmI5b0pnV0ZlZUNCWlhxQWZta0R2ZkoxbVpscDY0S1FfQnBjeEd2OHUwZ3lwYkJfdjUtelhSWmN5Rk1mUWFiT2hjcFJ1VjA1dlFYV2RUSDNtNl93eFVTNGN6QXBfcnA3eVAtZDd1LURsOVI3TQ?oc=5",
+   "time": "2026-12-23T17:18:30Z"
   },
   {
-   "title": "Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcnlVWndnRnpxZFFRWkpGX2FpaFpOZU55dmtSQi1CYjVUNTVINmNHSUQ3OVZUVUVkLTRlczVQN0Z3M2NhX0lBdXFGU0s5VXhpQi1KdlREb3Jfb2lUcVJwbXIzN3JpMG55MTFlQnBZMzRCdTJRcVFwU1pVbFZTcGlOc1M4eVlUN0VfQndGeGlyRld1dHJGNENSckZLcW9ycms?oc=5",
-   "time": "2026-12-23T09:54:50Z"
+   "title": "Anthropic flags flaws in Bitcoin's quantum upgrade",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcDdnVUpGSmswclRzWWZwa3o4djk4b2JKQ0diNGU5LWIyQUhEem5tRXFfNkhRMERXek9UZGRNMWNvR3ZzN1IxUjlQa2doWTUybW9pbzlZYmNUZXFaRElPaG1rNXVxSjF0eGJrS1lZM2xVOEJEek5JR0pqZHRRWGRYOUJiSFQzbUU?oc=5",
+   "time": "2026-12-23T17:03:21Z"
   },
   {
-   "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
+   "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+   "source": "Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQby1oRWVpWFZOclprWmlLOWtUdHFqYUI2bTNycVhjZXp3MUlZdlIzbklfM1NPSmxaTTRkUzA5Y1lVb09YWjhOdlBXb0o4Qnp1S1RubmJ1dzRab2lab1JWMHNET3BaMGVBaWVDSlY4dmIzY3p2V1dua1dlaEd1T0IydElEbWF0bzljcjNaXy1mdGVPLXM2RDljdk1IYXl2czQ0RW82bkFybXNHR0JCcDZqRFRYU0wteFJsaEthTkNIUW10QQ?oc=5",
+   "time": "2026-12-23T16:46:36Z"
+  },
+  {
+   "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHNpQmVjbTJ4WXdyOE1VM0FuRFpoMWp4ck9YTm5KSW5iWU52OFBHUThua0FlVG5VV01mc2RPQ3ZXNVA3ZDFXYjVEdzN0ek1ObHZ2RERXbUU2enhRR3lheTBINUx1MjZ2dTdPWmtzcTRYb0tfZkl3VGx1Q3pSV1Zxa3B6Nm8tWGdiN09tQVNOdWt6NGVzSWhKbmFLVm1lTU0yUkt0R0pyMHVHc3ZSSWFRUWlGNXVlZw?oc=5",
+   "time": "2026-12-23T16:40:33Z"
+  },
+  {
+   "title": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027.",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWE9nQjFWc3k1UnZoVjVWU24zdzVuTnN4NjJ0WnlBWU1vQlFabnNWYWVOWERDdGlRSkV0M2JhVDNZel9CcnE5LXA4cktUSXQ3ZmExY2tpTUNucHZJeUJyQkFUTjNSV1IwblNsblA5TURFMFkyR3RMMWRjNzJiSFRfVFRaMW4wWUpicGlEQzlJaFJkaWxRSkoxTmlSTzR3S1Z5YWtuc0txNGg5Y0RlV2JxUUREWlI5dw?oc=5",
+   "time": "2026-12-23T15:37:02Z"
+  },
+  {
+   "title": "Bitcoin quantum scare: Sell the rallies and look to stocks",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajhOdUZQaVRJelNjcWFycFU1UDM5MmZkRGkwSkRPOFJwSWNhaXNGcTZ3cmgyaDhoR0hpRHFWNHZoWmkxRldxaFdBRWlQZFRYWXJ5eHRNTHhiNmQyMHJ4TG5ZaEVhY3hIQW5zS1FKMzVFSXpCT0VvYkFpTG10cHd6RXh1cjhwcWVhdTBTSXozdmktU2Z6LXNrUGtUUjQ1VC1jVml6RHpfUVdsRHM?oc=5",
+   "time": "2026-12-23T15:12:33Z"
+  },
+  {
+   "title": "Ethereum Foundation tests whether AI can handle the network's future upgrades",
+   "source": "The Block",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWQwNjF2eTdPRXFEejlJTGF1VEt1cEZuX0xiQm9QZzdHSFhsdkVGSk0tdFpDMG1kbTB1X0tHT2JSTFptQVpNT3NfRC02REZlcTVfZlZnX1MtMzJVX3pRSWdoZG1ibDJfSzJFeTBnaXBIb0prQ1pwUVlOSDYySjVwUU9OZmliSFlMOWdCT3B3eGZ2d19NeVNoaW1jTm5UQXBYOTg4eW0xTlA0czlnV3lzbmxfQ0FQOGR5SUZQX0JWVVNpSlY4cDY1azhB?oc=5",
+   "time": "2026-12-23T14:55:00Z"
+  },
+  {
+   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmJ5c3hTWkVneEJ3VUd5UElNU2lGeHR2RjgyYW1FbUc2ZUVUQzV4YmVaT2RyRGZlN3libGN3OEo4S0VyV0Z0QTNOODdxcUdDelFncmRRQUs5RHJjQkx5OWdzVHdxQWV1ZHVEYVlJZHBra1BrSERDSGE2aTB0WkdmX2xEZ2tmQ2VmVnZWbXNyQ0hYd9IBlwFBVV95cUxPTmRnLWZlMGQzZjQxS2ZVOXVEbENVMWFIZzVlY2FieHFxSnVMQ3RUeHF1em1NQ1RXRHd2MGNzMFRtSHFqNG8taElRLXlXNWc1ZlJtU3BFdGhGZ04wLUxPNDYxc2tTQ0paYjJRYVlya09LR045bzI4UjNSV0hRaHJqZzc2cV8zVDBiS3F3OWJxVHFSRnd0ZDNn?oc=5",
+   "time": "2026-12-23T14:53:32Z"
+  },
+  {
+   "title": "Bitcoin Faces $9.6 Billion Options Expiry On Christmas",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkxJNE9DejlfVFpoUDdmREIxdGhUTzhmQlk0MGtTd2RoeVQ5VHJzMXVtdlZnaHJkYmRjd3NacTlMQ0RVbWtTTGVmZFU1dlBJd1locnE4T2FDQnkzTzhseEt0aDNuLWxOY2wyVWZGeXBvdldYcUMwRkpaU2hiNWtGTzh6aTlQZm9TTTIxU1FEX1RtVFJxbndEdmVwUTJuMjlpaV9ETUpzTFZMWTA?oc=5",
-   "time": "2026-12-23T09:16:57Z"
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMkNFY3A3NXBqWW84VS1QUy12Z0xIcmY5akVaejN6cnRqN0NDVTc0SXJ0OWFDUUVEQ3RiN0lmMkMtUllsZVJVMkhIYWlVdl9EQTdXNzNodXM4a05JMGEtNXhNNkhxcWtpWmNNVHVQMnNaNVVON0JCckVEOW92TnlBUjFVX29kRUxDb29jUDRMSTBjVzFH?oc=5",
+   "time": "2026-12-23T14:33:00Z"
+  },
+  {
+   "title": "UAE Royal Donates Stake In Trump’s Crypto Venture To Charity After Value Plunges 74%, Report Says",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRzIxdlBib1c3VXBOS3ZNY1p0RmdBVDZQQnprblpfMWYxX3c1cURKTUFvM3VrQXhheFc3QXJDWEhlczVzb3RDSVVkUUpmLW1uTWRXNndjOW8wZWpFMVZSMk1VVW5UNzA4RjNOUmhsYVVfR1pmdkNFcU00bkEwVm9rbjBiNXRsMW9fdjJ6VjNySVdJbUFHb21TV2xNWXN6THJpaF9pYU5hQm9Pd1N0U0dmeGJPSDYwSkpoQk1GSURoUkNJZXRfX3NpOEY3SG95VVFaejQ5VHFUZW9JRUVMR3kwS3VR?oc=5",
+   "time": "2026-12-23T13:13:21Z"
+  },
+  {
+   "title": "Crypto Weekly: Binance profits revealed, crypto thefts double",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uMk8tR3pEMTFHMnRQUjZFZWJmTTBTa2J0cXk5aHNZN2phbTNmRGxuWllxUVRNbnAwT3BySHY2dHNuV0pOWHdSanBTSkotaVk5NllsbG5GdU1UMmRLWWNiZlV3TnZqb2c?oc=5",
+   "time": "2026-12-23T12:36:30Z"
+  },
+  {
+   "title": "This AI Crypto Token Is Up 1,700% This Year. But Is It a Buy?",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3hqSGlTYl96UzJUdDJKR0ZNcFpLWjhQQzNKbDFIVWZXaURXOGNqcjlmcE5QTjBWemJkb2hydUJNcWZzN0Y2YzFzYnNYcnYxSm1uSVNyamlFTmlwZU9uT1pORTNaVTgwbUNpTDRZMXhyVkY2eUtBQk0tU2lHYXQzeUh3VlFIMXkyS2t5LXZGbkVncktIdmEwUnMyZEpXN3RuSkJR?oc=5",
+   "time": "2026-12-23T12:24:02Z"
+  },
+  {
+   "title": "Current price of Ethereum for Dec. 23, 2026",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Yk9BRkVfM2JHWjJoTVg2S1pES08xa1dEMzRIZmJXY3FOWEtTWDI0anhqZFN4UHNFR1pRUmZXR3FXUGJfb21uejdNdU5vN3Q5NkpweWNxeGotcDE1Tk1VUTY1VEVRUEtl?oc=5",
+   "time": "2026-12-23T12:15:00Z"
+  },
+  {
+   "title": "Current price of Bitcoin for Dec. 23, 2026",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wb0pmbXNXb1V6TzU1aXlITk1Udzk5Wm04NXdubG5ZNHZ1VDBGUmRpZmNVQk5nWlp0UW5Wc0pWUlNrbkczUENOa1B4X2x4U1FGMGxYTUd1bHFTSlFZTjVZcHpYYktWUW8?oc=5",
+   "time": "2026-12-23T12:15:00Z"
   },
   {
    "title": "Battered Bitcoin Braces for $9 Billion Christmas Options Expiry",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlJ5aVNsa0pVN0l2M2c1Rk5lQm9ScE0yaXUzWko0bDdtVFMtcjA3amRhMDFqRk5YaWprWkpEZ0gwczRHekV2U1pCQkRudDR3S2ptSVR5Q3JqYng5cjM4RTNDYVpJMkFTUDlmWlctWWVSYlktU3QzQzJHMWwyWUdKWjM2ak1BNUtOTWptUDVidFpiU3NrMjNHci1uRWt5QzV5NTRfTzVIUjhpU3ZfbmhqQ0pSdw?oc=5",
-   "time": "2026-12-23T07:03:00Z"
-  },
-  {
-   "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
-   "time": "2026-12-23T06:43:02Z"
-  },
-  {
-   "title": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajdLeXhDX09xOEp5SjM4YjFpSXRZRzlORjVZbU5Tcy1fMlo5Rm1felNmYnJ0NERlTWhBMENfVERFNkc2WkJwczVPdjlEMFJpUlhOdFNhVzB1MlZtUXM1Mng1aU5BcDFqalFMVEZUMGZ2SlkyYVVRZVU2OE9wTzdHNkQ0MENpSnFuYzdsUk1FYUhZZHRtSDBRVG1HaXgwOFBtYmc?oc=5",
-   "time": "2026-12-23T06:39:00Z"
-  },
-  {
-   "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHFiaXRDOHRSOThOeG9vUGdra2gzRFFQeHdkZVltd3dKOXVzd1JIV2w0VG9PYVliYUMwNUZTN3c2QjI2TG9VRV83QzJKZWk1MmlSTk5GSU1OTmxoODdiUGlrcU00b2NSeHlLd285Q0JzWHFNS0FrUnh3dDN2dDI0OWQzZHZGQXN4YlFjaTlUY0hzMlVwb1BvVm13M2tuVGV0TWFQNUFZSkg1cy1iS09SUlMxLV9HZm8?oc=5",
-   "time": "2026-12-23T06:02:31Z"
-  },
-  {
-   "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
-   "time": "2026-12-23T05:21:39Z"
-  },
-  {
-   "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX2NZUk9zLTl3YUxFSGVPdEJYRkVVU1luYXZYZ2xtSkVwcHBFLUY4UGNPR3RYdFJ6WjZySy1HR2lRcnJreHl0cEFjblc0eXNYSkRlazNsQXBsRDFTVGtCRWNOT1ZsWmxwZnVMdU1kVnVwOEpNbDFndmtCa0dJZkdNOENSVmpVRTVYcG5sdC12QmlOck1wOEEtRjBJeGRfSko3dVl4VnF1UnUwSkR3cVRBN2xfVjY3dEo3MFRLOUVyWmpUcXB6TE5xdWdqLUxRaW9YZElYRkVjdzF6TEhXSHhvUk9FUQ?oc=5",
-   "time": "2026-12-23T02:30:00Z"
-  },
-  {
-   "title": "Bitcoin Surges After Anthropic Research on Quantum Threat",
-   "source": "Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVY0UVc1azY0dml6Ym40T1V4LW9peVYtN1RuU2FhM0xEYjh0WlZRZVA0ZlZkaEhNeGZ4ZlBGZG41X0FfdlE4ZlRwTFhLRlpsc0ZHSElZaUMwTkE0a0hXakJaMHdqUVN0YVZ6WU9LYWJZUm9qcDN4dWZ1T0U2Rkk4MmIwUk9JcHNuWnVqNFY2Tm9LTS1qU1pVZGxR?oc=5",
-   "time": "2026-12-23T01:37:00Z"
-  },
-  {
-   "title": "Ethereum ETH",
-   "source": "Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
-   "time": "2026-12-23T01:20:35Z"
-  },
-  {
-   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
-   "time": "2026-12-22T23:17:58Z"
-  },
-  {
-   "title": "Galaxy Digital must pay $100 million to BitGo over failed crypto merger",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHVaLXBZR3pHMGN0WklYWmlCQzI5eHR5Q0ZNWWpZTTJpMUZIbGhmRTVyeFlNN2otWTFIQXBPTUhUeGM5ekZ1b3hKd3RrZEQxd2hlTVNGR1lJdlhlTW5Wd0loOHdueVhNUFgxTHNiRENlRHZ3Mm1xekpCNTRFSk15VDRKSzhGOGhlTTNJQzNaWDQ2WUs0VVVQUk1PamtLN2NYRG01OVhWeXRNOUhMb2RQV2ZDRWVmT25MYkYwbldPYVU?oc=5",
-   "time": "2026-12-22T22:20:10Z"
-  },
-  {
-   "title": "Bitcoin rises 6% to $47,580",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
-   "time": "2026-12-22T22:11:43Z"
-  },
-  {
-   "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
-   "source": "Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5",
-   "time": "2026-12-22T22:11:15Z"
+   "time": "2026-12-23T11:05:51Z"
   }
  ],
  "ko": [
+  {
+   "title": "비트코인, 이더리움보다 펀딩비 높아…두 자산 중립",
+   "source": "토큰포스트",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGV1daOW5YamwxTW9OT2IzMmtFSzE5VUZhVzlyTnVucDlKNDRvQTRncTBNZTRBd2Q1TFJBZVFwd3RzYzNON1UzaWtmSTdFLWVLeU0wTGRLR19vSENrbkdjdNIBZkFVX3lxTE5zZGpHTjRpX044Y0RBTHdhTG1WRmdRTWQ0VXZYWEZWSEFmbG5iQXB4ZWtOT1JhVkctWHlEdVpFejNwNjFqZGR4bkdNRktvYWZiTllsdGFwNFdTcHZpdGttcEhFa2lMUQ?oc=5",
+   "time": "2026-12-23T16:39:17Z"
+  },
+  {
+   "title": "비트코인 양자컴퓨팅 위협에 관심 폭증…구글 검색 관심도 6배·X 게시물 58배↑",
+   "source": "블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OcjZpVTJfSGRyZDNCWk1IY3JmSFBZY2dhYjV6LTJUNmhPWU5kODBBM293ZnFBaUw0OG9hMDRnZnh4Z1dyX0VlYkhYMl9qTnpP?oc=5",
+   "time": "2026-12-23T16:31:26Z"
+  },
+  {
+   "title": "中, 비트코인 채굴 금지 확대 추진…채굴기 생산·판매·수리까지 규제",
+   "source": "블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jcE9pZmJta1hONENoWDVyQ21qbC1UUHl4LXRUOHAybXRIVFMwX2RTa3h4T0JwZUg3MXkzNmJDcFdUZ3NyYUUtNHA4NzQtMl9w?oc=5",
+   "time": "2026-12-23T15:15:18Z"
+  },
+  {
+   "title": "2027년 앞두고 Schwab, 비트코인·이더리움 선호…리플 Ledger·Avalanche에는 신중",
+   "source": "Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhdk5nOXRPQ24zUXlGako0NExiMGx0UjRfLXRmclVFNmVIemFDYlR6MjItZGhqbGlrcXBQcGR5Q2dzN01IWmltVzNHc3N1M21YZUJjSFlNYzdyQnJxX1RGbklOQW5HQjI3Q3hvMEwyaGc2dWc?oc=5",
+   "time": "2026-12-23T14:43:00Z"
+  },
+  {
+   "title": "비트코인 '공개키 노출' 비중 27.8%…한달새 8%p 하락",
+   "source": "블루밍비트",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5seE13ZEozMTdMVXl2RGhHTllWTmJIdm5UUXBlaUJyOFNQU2lxYTh5THJUOXFSUmw2SElUNC1EOTJYMG16dkM2aC1uNmFxQTFS?oc=5",
+   "time": "2026-12-23T14:42:31Z"
+  },
+  {
+   "title": "DAT 비트맥스, 비트코인 전량 매각 발표하자 상한가",
+   "source": "디지털애셋",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTDloYngtWmFnR0tKNFFad2R2ZDJSTFR2UWdkSDFubU9WZU5DTW9hWU1BRi1Qc005OTlXZG5Cem1pZ0l6TWFoUExweHk0MUJvZnduSkUyOHUwd2piWVNwdHlTZS1aYWlRamZmSUlyVHhnUQ?oc=5",
+   "time": "2026-12-23T14:28:47Z"
+  },
+  {
+   "title": "\"재산은 비트코인뿐\" 체납 2400명…가상자산 첫 추징",
+   "source": "JTBC",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LdGpNWVpkcjR6OHA3RHZPNFI2MEdJX1p1TzJEeWxnbkk1d25YRThicl9FM2NCQkhEUDRvc1k0UUM4TzVMVlJ2LXdEaDhpNk5DdXpDRUZfTmZYc0JCbkZwOFptMy1pNjhC?oc=5",
+   "time": "2026-12-23T13:30:03Z"
+  },
+  {
+   "title": "비트코인 4만7000달러 선 등락…물가 지표 대기",
+   "source": "블록미디어",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51dzN5bWJpTlFLOVJnWFlVcXRBYWxVeWtJSGhWLWRCaGlUSnprbXNZYVVmMWhjMGhJOU9TbzZoc0NJVDR4UmhPMjFZMU90dkl0Q3JDWnZJU1M?oc=5",
+   "time": "2026-12-23T13:13:02Z"
+  },
+  {
+   "title": "[주간코인] 양자컴퓨터 공포 여전...비트코인·솔라나 검색 1·2위",
+   "source": "디지털애셋",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtYVc0NGJGRTQ3MUNpZEZ0WEpBYmdXUlRmTlIwbXE2MDhTLWxhTm1ra2ZOazZ0SDBKbTJ4ZmNyVG1IeU91LW5jLVBZQm9EODVuakZBT3ZEcG45VFRlTGtoVDdHWGNWM3JTREtHMGFBTnhSdw?oc=5",
+   "time": "2026-12-23T12:16:47Z"
+  },
+  {
+   "title": "“8번 중 7번 내렸다”… 비트코인 ETF 유출 속 헤지펀드 ‘숏 베팅’ 급증",
+   "source": "블록미디어",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55WGZ6eUtzVGdCUHVzUlVDdlJWb1BILXZpek9WUUtrcUxsVWJJMjloblR4cEd0MTZfUGFWOVV5V2JkaFd6VTB5cENoaE52ZzZSX1hOUFVDcVM?oc=5",
+   "time": "2026-12-23T11:33:27Z"
+  },
+  {
+   "title": "비트코인, 4년 만에 가장 싼 구간 진입… 바닥 확신한 개미들 ‘빚투’가 변수",
+   "source": "블록미디어",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hZjFyRmQ3eGNMcldRaWNLbFczTDlIUDh3aHR4MzQ2YjF5OHAwWk9CY1ZQZWFkVUdNMWJrUTk0OVVnVjlhVnNFa3ZxUXI0NFc0ejVhekZvODc?oc=5",
+   "time": "2026-12-23T10:35:30Z"
+  },
+  {
+   "title": "4대 거래소 비트코인 김프 평균 '0.98%'",
+   "source": "디지털애셋",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtYXZxTFJKeWFsTjdVOGpJaVBTLWZHWnl0RmtnZllzc1lXM1BtenNxMnBNQlNVc2ZrVFd1NWNkMS1VNTU2cXBqeHZPUEZSaUwxTkJoMU1HRFhJYUZNU0hOQlUxUG5mVGpNeXVRTUx3YjlBdw?oc=5",
+   "time": "2026-12-23T10:00:00Z"
+  },
   {
    "title": "디지털자산법 제동…與도 \"통과 어렵다\" 기류",
    "source": "파이낸셜뉴스",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLcWpUd1Q5NWNpRnZ1T1hXSmZOa2NvalVIS3NUZmtMM3NnaUgzdzc0Z2R1RnFVX29SRWRBZW9maFNuS3RhWExMVV9BdzYwNk13b3hMRDBvVlJjdw?oc=5",
    "time": "2026-12-23T09:22:33Z"
-  },
-  {
-   "title": "[퇴근길시황] 나스닥 내리자 비트코인 5% 반등… 코스피 5220선 회복, 美물가 주목",
-   "source": "블록미디어",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5paWozR0FPb2o0RFFENzRpa1NNRUxDckFBWGpOV0NHdmJMUlQ1WWFlbTRaRDhNd0JkZC0zN2RPYkxEeFRZYnp4TUUydFowaEJ3cVg4cUY2Wk0?oc=5",
-   "time": "2026-12-23T09:13:26Z"
   },
   {
    "title": "비트코인 담보대출 이어 리플과 해외송금…전북은행 '크립토뱅크' 속도",
@@ -116,72 +182,6 @@
    "source": "전자신문",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OQmhDMTZiSmtJZDFDWmpva1liNXBEa2N5ZXVYWi0wTURRNlBDUDRqUFVhVDIwcTJkLUFyQlN5NDUycW1IUG1YMTJTRWdYQQ?oc=5",
    "time": "2026-12-23T08:37:01Z"
-  },
-  {
-   "title": "DAT 비트맥스, 비트코인 전량 매각 발표하자 상한가",
-   "source": "디지털애셋",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTDloYngtWmFnR0tKNFFad2R2ZDJSTFR2UWdkSDFubU9WZU5DTW9hWU1BRi1Qc005OTlXZG5Cem1pZ0l6TWFoUExweHk0MUJvZnduSkUyOHUwd2piWVNwdHlTZS1aYWlRamZmSUlyVHhnUQ?oc=5",
-   "time": "2026-12-23T08:26:05Z"
-  },
-  {
-   "title": "블록비츠 “디지털자산 거래소, 전통 금융시장 가격 발견 기능 확대”",
-   "source": "블록미디어",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VOHQ0TV9UZzRpMERuYnk2TEFrNVNDTlBxVnVzMmZsV3pYSVZOX3BLdVFpZDRQMG5zOXZOWmJHM2VEYkYxZEFwdkVlRjFDbEVGMzZXQUhYVE4?oc=5",
-   "time": "2026-12-23T08:05:00Z"
-  },
-  {
-   "title": "[단독] \"여당도 반대\"…'대주주 지분 제한' 디지털자산법 좌초 수순",
-   "source": "파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdHdqNkhLaXlkTjd2RndwWmtQV3k0dkFRbEZDQU9aUTZrSVk1X3Z0UTlMV1dsYmNqUWh6VEFIeS01YWNuOUktUlVGZTB4LTB5MWxNQU8xYzAyQQ?oc=5",
-   "time": "2026-12-23T07:54:49Z"
-  },
-  {
-   "title": "비트맥스, 보유 비트코인 551.5개 테더로 전환 완료...약 350억 원 규모",
-   "source": "Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bVV4VlI1RFl4cFkzSE5CODBBcjVvbUcwbHppemRxYnZ5S0Nqdm5fR1NrWk01dVNJT1FSUHpRVWphWUhlTHRZc19TbkU5bEdYM1FtN1dScDZjQ3V5WmNkbGRIV3FQSGZLMW9iMEctRXgwQ00?oc=5",
-   "time": "2026-12-23T07:42:00Z"
-  },
-  {
-   "title": "FIU \"디지털자산법 맞춰 특금법 전면 개정…가상자산사업자 규율도 손질\"",
-   "source": "아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54QThRcFhEVUxXeGVvM0hnX3otZFVZX2JuN0dTeGZQVGNQMGpqalNpVE9fbHB4aXk4ZjVZWVNBLUpjaWFTWUR1dWpaOUVVakxqZmdnb3JjdGxrZFJKSGNrZw?oc=5",
-   "time": "2026-12-23T07:39:09Z"
-  },
-  {
-   "title": "앤트로픽 '양자 방어' 연구에 알트코인 반등…이더리움 4%·지캐시 18%↑",
-   "source": "뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLazNhaUx4ZUpNckVaZ2FpaU5GZ2podTBodE45NGZkWTZqYkcwSEprYlZDd1NSWHR2M1EwcXE3Q3NIOFhydUxEWl8zZ3lPWnB6VnJWb0Z6eWd2S0pHcU9KUTd6aTVMdw?oc=5",
-   "time": "2026-12-23T07:36:40Z"
-  },
-  {
-   "title": "비트맥스, 보유 비트코인 551.5개 매도...테더(USDT) 약 349억 6,000만 원 수령 완료",
-   "source": "Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzb1MwazI0aWpXdnZVNEt0REVOdnhnVkhOaFdIOVVRa0Q1M2tmb1RwMmp0aVpBOEZrN0g1TjVObndXNHJLS0xLbDZxMk5mWUVDMjhfV3pKQ2tjQW1GRVh0b0pRdm8wX0NjYmpmdmFUX3NzaUk?oc=5",
-   "time": "2026-12-23T07:33:00Z"
-  },
-  {
-   "title": "비트코인 상승세 타나…“4년 주기론 맞았다”",
-   "source": "이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNamhhTDdoWWU0eXRVWU5GQnZRd2JQd2ZNUzZGcWlJb0ZGcGFSYmQ1Q2o3SjdXY25HVUlLeVh2QXlzcDQ5UGZUcFBUZTgzX0t1OG1UaTdlODI1OEh6ZjhsRDZOVk03UXFJZmNkTFJHS2R4TllDdlJSekw5aTUtOWh3Sw?oc=5",
-   "time": "2026-12-23T07:20:37Z"
-  },
-  {
-   "title": "비트코인, 성탄절 90억 달러 옵션 만기 온다｜Global Money Club",
-   "source": "중앙일보",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ybHBTWGd4eDZHV1VZbWl5cG0ycjdxbGlYaWt6UEZtakt1UUZ5QmtiNjdEcjZibm12eUFoa3h4eThvUVZ4TFRhenl4TDRyYnNuS2J0ZE1EUktOaDg?oc=5",
-   "time": "2026-12-23T07:08:10Z"
-  },
-  {
-   "title": "“양자컴퓨터 당장 위협 안 된다”…앤트로픽 연구에 비트코인 8% 급등",
-   "source": "한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yU3AzN3d1X2FMQ2lUOU5rNUFVbzVFUkg3Wi1JUW5mUWR4SVo5bENqMXIzYkJHNkpFakxHeXFVTFJtZzlvUUdaNFZQVTQwU3FTZkFndXNtSGFhdw?oc=5",
-   "time": "2026-12-23T07:04:04Z"
-  },
-  {
-   "title": "이더리움, 양자 대응 강화…상위 1% 검증인에 권한 집중",
-   "source": "블루밍비트",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91T2xPdmFiMmN0eXBPRXh3R0ItX0FYb2Y4MHk2N1hIdlRVbTlGQ1FhV2w4d3J3TXFZN0duMExmUE94d0d4bDdZQ0c1MTBGOWVv?oc=5",
-   "time": "2026-12-23T06:43:37Z"
   }
  ]
 }

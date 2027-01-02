@@ -1,6 +1,48 @@
 {
- "updated": "2027-01-01T23:40:24Z",
+ "updated": "2027-01-02T06:22:15Z",
  "en": [
+  {
+   "title": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
+   "time": "2027-01-02T02:45:00Z"
+  },
+  {
+   "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnhSc293ZUpvYWtORE1mcjlFQklVOFhucVRqV2VRRWVDLWY5MDR3RXhpQ3YtZk1DYzVKTVktbHJVd1R3Qi1KaVVIX0oxLTk1ZDBoUnp5Uld2dkh5UjRGb2ZDTEhVWE04SkdmQ2hPVWtaUlpKeGo5djQxMDJibkkwMS1neF9rbU51eU8wWGVnNUxaOE5BTE4tTTlQdjRhRm1QRHRlQXFCSDE0LWNxYlpXWXYxUTc?oc=5",
+   "time": "2027-01-02T02:30:00Z"
+  },
+  {
+   "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+   "time": "2027-01-02T02:26:00Z"
+  },
+  {
+   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "source": "Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hZjJLN01DUE9CVDNTVE1RT0hiNlVqQ3VjRy1nOTR1WnRBYTJlaWFiSFVZU2ZRUS1kUzhNd1ZmUUJSMnZCZzJmNXJnOFRHUmxESFByeTVYYzZkWHhOenR0Vy1JU2VWZFBadUlJWnJBSU52dEYtakRod3hodTU?oc=5",
+   "time": "2027-01-02T01:56:51Z"
+  },
+  {
+   "title": "Crypto’s Brutal 2026 Had Some Unlikely Winners — These 5 Coins Defied the Rout, With One Surging Nearly 1,900%",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOblBWczRCR1R1ZjNIWmZUNVhaQ2VlX2RCRjFodXJ3RGRBdlJldTROU3ZtZEZGdXZiRlVQS2FTRUdOMVpUempvTXNmU3NvRWdtSkdFRU5YSEFJS3lmcW9IM2dGNk1KR0ZXcHFYaC1pV0g4dHNKTjQ0WnVDQ3JPeDBoT0VJYUtobmVtMWVyMV9fTlRyLVNVTEoxSi0weHY?oc=5",
+   "time": "2027-01-02T01:30:00Z"
+  },
+  {
+   "title": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEtfenFoc0hmdjNOSUNBU2g0STJZLVk3S0VCLW1YZkpXdWxhSkhqSkk3Y3RETkMydUt5UjdUNW9fdXRueTZCNzJBWHRveTE2cV9iR3dDck05ODdGWU9NTXB0N2xvbGdOVUt1ZUlPR3RmbHFDZDlnWVluU2x6cHdjWXp6eEJEdw?oc=5",
+   "time": "2027-01-02T00:01:00Z"
+  },
+  {
+   "title": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTkNENVQybFlWY3NCdTRFMDZaLW9uQ0lUQ21hMnlIUm9CVzBpNG5INTEzUk5McjJLRDgtS2pPakVBLS05WklfTWxZcDl3a01HXzNYVDZQdEZsYWt1a29Hc1RrdklPRFE4RTYyWXgySWJ1Z1VCWXFBRzI1bVVvZGNJNVhBNENKSkNwV0ZjeGVJUXViemo4eU04?oc=5",
+   "time": "2027-01-01T23:36:23Z"
+  },
   {
    "title": "South Korea's landmark crypto bill stuck in limbo over two major sticking points",
    "source": "The Block",
@@ -26,12 +68,6 @@
    "time": "2027-01-01T20:04:02Z"
   },
   {
-   "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
-   "source": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnhSc293ZUpvYWtORE1mcjlFQklVOFhucVRqV2VRRWVDLWY5MDR3RXhpQ3YtZk1DYzVKTVktbHJVd1R3Qi1KaVVIX0oxLTk1ZDBoUnp5Uld2dkh5UjRGb2ZDTEhVWE04SkdmQ2hPVWtaUlpKeGo5djQxMDJibkkwMS1neF9rbU51eU8wWGVnNUxaOE5BTE4tTTlQdjRhRm1QRHRlQXFCSDE0LWNxYlpXWXYxUTc?oc=5",
-   "time": "2027-01-01T18:41:00Z"
-  },
-  {
    "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
@@ -44,30 +80,6 @@
    "time": "2027-01-01T18:01:03Z"
   },
   {
-   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-   "source": "The Block",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3NfcmxIYnhYQTRNamVDd1F4Q2FTZUlKanBpSVZ2QnFnYjFYRnNLbDN2NVpGb3J1ZE5kTDNSRnE0Q0ZON284enlGZHQ3dFZFSVJRRzdWTG1vYkRPQy1XTkpUNEMtbEsyWmlpNG84d2ZCU2IyV3RqQmJxdHY1anVvTUxYRGZKYlZfTEFtMG1zOG4zci1fTFFHdkF4N2NPSXpiNTlrSllLZzVzMmg2THRrVnBOMU45NGRVd29VV19fWEg0UW1ZczJfQ2pOMA?oc=5",
-   "time": "2027-01-01T18:01:02Z"
-  },
-  {
-   "title": "Has Buying Bitcoin on New Year’s Day Historically Paid Off?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGRLVGlXOU9wWUZldVB2bXN0S0tYdXRadDlzYWJ4QTVZZzFvcFdfRnBkOE9EZVNXdHQxVUFSSVBlV1AtMnNwU1FiVFBSVUFNRmtUZVNiRXNFdDRnRlhZSWJUQmJTaUhJRGFmOUIxNTZWbGNXRFVFcXNPYW0wa1p4R0xpWlRkdmpNMzBxdmtodTE2UEs4YTJ4WmRSZ1VoWjluTW5r?oc=5",
-   "time": "2027-01-01T17:29:32Z"
-  },
-  {
-   "title": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHdJa3lUTmhpSjR6ZWk5dHNONFU5UERIQUg5R2MwZjBJSjRBRFVMVmNXaFc1LXdnTmdlbkM3LWN3NzJ1dExjdzVBTWxSTGQ5V284ZloycTZzd0lXMDN0dmR3M3FQMjYyYTkwekQ5OE52eFBFU1lXekN3d0wxR3Nvb3dnRTZ2ZmdYWDVRMGszWGwySDBBSXNGZXFLTTdzZw?oc=5",
-   "time": "2027-01-01T17:08:23Z"
-  },
-  {
-   "title": "Bitcoin’s Quantum Crisis: Held Hostage by $50B Ghost Wallets",
-   "source": "The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaXpGLUltanJMMUVwSnZnSmxORlV5TkZqMnljc2lMN2VSSDE2Rnl4bjBRZUsya24yN1BacUdnaW11cnd1RVNzMDFPNHdxQVFQcWdPQjh5c3FobldYSVdlSzJRZ244bDhlZHFyWU1TYXU5cUl5N3pFQUNYOU9KVUF3dkRmN0tMU0YyMHA3NkY2UXM0YjZR?oc=5",
-   "time": "2027-01-01T17:01:00Z"
-  },
-  {
    "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
    "source": "CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdlVNN1RfVER2eURHQkZxcFhrNFhDVk56bjIzSnV2dGd5VXppR2xoeTdoeWFJVkljRkVidks1M1lEQVpMM2ZnWnlWWTNOMW9YcUpxRXFqZmduWUE2TW55TXJ1bzlPaXJuOXZleTh4S2FDdXNBYVdWWVU4bEQyelBuLWNpRHJ6RjcycXVHR3hjUlBOYVl1eVN2VmttVk5GNXYtcDN4b0I4ZGNybDQ4eDlWdmljaFNqc0pBb3dMU052S1VDQkxjclR1TGxn?oc=5",
@@ -78,110 +90,98 @@
    "source": "Decrypt",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk5pYnBCb1VwRU5BNDlOT1NVeUdNM1JiZlEwdjM0TWpfdkRWVlN1blFNdGhobl96QlRzUHZ1X3Z4MC0xbUcyUVlWdlR4bFBySi0ycTl0TjBYSElIQ0FQZ0M5VzJGUWV0VWNXZHMxb1NsMmFFQ2JBY0V3ZDdjT2NvVWlvcFVVT2c?oc=5",
    "time": "2027-01-01T16:01:04Z"
-  },
-  {
-   "title": "10 outrageous forecasts for 2027",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVBXRUtiYS1vU1FXcnNCSW1vVi1vZk5lNDFBMkZCOThuQldjYm8tQS1yVkRmVE4wX2V5eVNVT01SM0Q5VmxHSFJMc3pNd2YwYTlLWDFna0Z3ZzhYNTVTUFhsSzQtNDNxNHFwNTZEVmItNW03TnlOYnlyMGRVQ1FYYjNn?oc=5",
-   "time": "2027-01-01T15:46:53Z"
-  },
-  {
-   "title": "Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaGxnc2gycmFZdTFZbm00VURvbDhhdkdvTS12UVFHVks5OUQ3aG81Qm9lZVViRXlROEluV0pxMjEtZzVyck5YbzBnUEstZmhabmtTVjZ5aEdEaE1SR3MtdTBqMzBJeGNGOF9Xb2p4LVVlN2czcFVVa2pyem5zOVV6UmVISWdwOHBNcHBn?oc=5",
-   "time": "2027-01-01T15:32:32Z"
   }
  ],
  "ko": [
   {
-   "title": "[아침 시황] 비트코인 6,499만원, 24시간 3.1% 하락",
+   "title": "[크립토 인앤아웃] 비트코인·이더리움서 대규모 유출...솔라나도 1496만 달러 빠져",
    "source": "토큰포스트",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NUU5oZ05YUEFDNzVueHFQV2lrdUo2UkgtRTdOeDJHcGpFdXdhdXFsdnF2QXN2VGIycGhLbFJXRFRtc2ctZUgzTm1tQjZZZ1RpV0t0V3A5VENqX1VMd19vQ9IBZkFVX3lxTE1IaGlsN1J5dXlFalpOeFJhT2plSGdOZ1dyNkdidW9kSTVxdlh6WDJFNXJubm5NRGNDQTVSbGlWMWpEdGZtOFFNblJ6a0xNMDNLNWlNRGFGcFp1aVZTYWRqb1RfeTJUZw?oc=5",
-   "time": "2027-01-01T22:30:38Z"
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jMEtoaU5MUnpOMGlEaHVnMXoyXy1FejlJQmhwR3c2VmJYOUtZYnZMeGZjWTFVTk5BLUJLcFREbzM5ZjVHNXlPeF81UmVKcEs3QnM4VGNmSUhuc00tdEdZVNIBZkFVX3lxTFBSSUZ1cU5nWnpfX1pncFhuQ2ZIWW56UmFfNTJjWUZ6bXJrcGRYaU05bHllUGsyLURIdlZsUEJua21NangyeE1TNWd2NWYwcElsWlNYMlhwTnhvUHFvcnFUSmZMeVVXdw?oc=5",
+   "time": "2027-01-02T05:30:44Z"
   },
   {
-   "title": "비트코인, 새해부터 휘청…4만8000달러 붕괴",
+   "title": "톰 리 \"연준, 6개월 내 긴축 기조 완화…비트코인 반등 기회\"",
    "source": "블루밍비트",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSRmV4U0s5aktxWC1mV2NONU9EMGV1VDJBdElsYTJNWGRxRzhCYzRLUElucWdvRWdUTlZKZnVCMENnSk9DU2dSVHhTa1cxRXNW?oc=5",
-   "time": "2027-01-01T22:29:47Z"
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnSTlMZkpvajBSTlA2NkVkVFFUTUxEOWhiaHlXWFlLMTZ1ZzEyM01QZGJVMnRZQUlPWHlfbFNhdk9QMlY0RWc2Nno1MlB0a1ln?oc=5",
+   "time": "2027-01-02T05:10:01Z"
   },
   {
-   "title": "비트코인 4만8000달러 하회⋯이란·쿠바 재공습 우려",
-   "source": "블록미디어",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44UVQ2endTMW9LenNfaTJRa3NZM0otdHJ1R0NxSThHczBmdFZLWEJHQkFfYU9CWmlYTElfUEdLU3FCNkV5XzZlTFlGRHVPUmJEX0ZOUkdRNWw?oc=5",
-   "time": "2027-01-01T22:25:40Z"
+   "title": "[美이란재공습] 24시간 거래 비트코인 4% 급락",
+   "source": "이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmpEakxUTmFkd2JHVDBoN0tQdDdvNHpyYlZjcnZkekRUN3NHMGRSNW80cC1QSUlETXoxQkFoWmxFVERnTFJ1a3ZmWW5tVERfazl5OU9BcHM5ZnlxUlZfSkxlSkd6UnBWUmR3dTJlQTNCN1RNR1g0Z05PdHN2Tm5Jag?oc=5",
+   "time": "2027-01-02T04:41:09Z"
   },
   {
-   "title": "비트코인(BTC), 시총 2조달러 회복엔 두 배 필요",
-   "source": "토큰포스트",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NT3ZMUmtvcVdES1oxS19XbV9HbzlwS1F6ZU5RZkh4VWs0cHQxeHZhZEpOU1pzdmhQc2I2a2Z3S3lDQ25SQWxIV3VwX3VWbGItQ2RYZElWdW9jNXFtb3RTcdIBZkFVX3lxTFBMNlp0bW5icFI3NFQ4c2hxcy1zNTRrSmZ1X0dUVVNBRUFpRWFfMXNta21iNE1CMUhTblZVRHlVZExxcVFtS21ITUJHN0dpXzh4eUhzc3RtQkFyX0ZhamJVTG54MF84dw?oc=5",
-   "time": "2027-01-01T22:09:50Z"
+   "title": "중동 확전에 가상자산 선제 급락...비트코인 4% 하락",
+   "source": "YTN",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55X2JqSEFZVDVDTjNoRGN0bUxzclZCVHIzYUJiVENHX1lvck50RklSeGZRTDJNb2dJY1hwOVo4VFBRdHNuUVhoLWxFOHNTOWQ1TFFjYjB1N1dXbmtZM0JIeGgwZW1DNERmQUZtT2FsYk5ZaERncHc?oc=5",
+   "time": "2027-01-02T04:36:00Z"
   },
   {
-   "title": "美 IRS, 외국인 스테이킹 보상 원천징수 완화…이더리움 ETF 투자자 수혜 기대",
-   "source": "블루밍비트",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkTWlzY2NDNW10SEhOalZzU1JTd1JxaTJTU3czRno1eHZmZEd5N3FsTXU0X2JOd0JMUWFMZ0VoNndHWlRLaEZqejU0MTloOC1t?oc=5",
-   "time": "2027-01-01T20:11:48Z"
+   "title": "비트코인 4% 급락에 4만7000달러선 붕괴…국제유가 다시 뛰나[미, 이란戰 재개]",
+   "source": "파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrZnRVTEFYTzZYTFJxVF9LYk80M3pkZDVQMFkzYW9JcmpQRW5TMGdkbG1mMHpxbTNzZDFXRlJ4cDItX2I5aWdRQUR1b2I0d2VYcnhjM01EMkFHZw?oc=5",
+   "time": "2027-01-02T04:28:40Z"
   },
   {
-   "title": "美 법무부, 엑스알피·비트코인 등 108억원 규모 가상자산 몰수 추진…89% 바이낸스서 압류",
-   "source": "블루밍비트",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoVy1LVEZQMnFhb0RhT3Jlci1XMllKcFRzSFpZZEdTN25Cbnd3WGMzdENNdGhqMzd3bGVIMFIzR2lVRVdHWWRzSkFQMF9HLWNZ?oc=5",
-   "time": "2027-01-01T20:10:18Z"
+   "title": "코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
+   "source": "SBS Biz",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XR01hdnhTQkJDMG05M2dBNVltcHlhSnJwNTVLNjd3OHBzWmMwdk8zSTNyeThwZFBHa1JNN05ET0g0dGdpakVLbWgwVm1GcnRjQTNn0gFYQVVfeXFMUEZ6bmFLbUtZXzB5VEVObkVEYnBDMGJ4d3FzcDh0R1lCUVZtWHhpSG1JSFhqTEo0RF9KODkwUHE0eUE4Ty1janl4UGozNzRlTWI5ZnZkNFQ1bw?oc=5",
+   "time": "2027-01-02T04:23:00Z"
   },
   {
-   "title": "[모닝 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,058달러, 이더리움 1,610달러",
-   "source": "토큰포스트",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZcmwxSTNGODBtU1FHbkc4NFU2Ml9WcVlkenhCX3BoMWdaUlJkbTRDLTd2eVNfRnpYWEZsUXFaMmh1ZzB1LXdhcHVqWFVBeC15bFQ3clJTd1rSAV5BVV95cUxOeVRNNWlxVjhndUlfWWg1NDRVa2NZYXlLNU5ZNUZ0Ylc5Uk5rTVUtVmVMUVpuNEpVdV9LMHp3cExHVGhjS1RPWl9mbHJycWVKZThIdFpYUTVQbm9kYzJB?oc=5",
-   "time": "2027-01-01T20:02:26Z"
+   "title": "\"월요일 증시 어쩌나\" 새해부터 불안한 신호…이란 공습에 4% 넘게 급락한 비트코인",
+   "source": "아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QM3o5WnJNUUYwRlh3QWY1Q3o5TWFCVVRUcHh3SFNIOUwwVlZkbVNrYU9mM2R5UDFsTjdUb0xuNnFPQWduZ1M5TFhEU1RnTWhvMVNPNlVWNHF0cm0wSUp1Qg?oc=5",
+   "time": "2027-01-02T04:19:23Z"
   },
   {
-   "title": "\"비트코인 4월을 기대하라\" MVRV가 가리키는 가격은?",
-   "source": "블록미디어",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tNDZUQVRSVzVleXhac1JIT1oyOVlpdWltRWhOX0ZFXzR0WDhmNWVscnJrNnFPVmlYeFlrZDBEcHl0Mmp0WDJMOEZxaWtkUlFIQjZ4Vjh3RlY?oc=5",
-   "time": "2027-01-01T13:24:28Z"
+   "title": "비트코인, 새해부터 와르르…해킹·美이란 공습에 5만 달러 회복 '먹구름'",
+   "source": "머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TLTdjSzVZVWsxTEVhQU5WWXZlX00zRzdZQVlWYTU5Y3RkV21BUDZJWThmanh6U3FSWFRkQ0tremxjSGdVYkZDMGZiSWpDeHhxNFJ2MHhSWHZlMkNvc2luUmI3Tmp6RVVL0gFuQVVfeXFMT0dhNjF0TjFIdUdyZ2pELXY3MHM1RlZsMmNZdXI4RDVfNVZlMV84dXpLelp4LWVqQzNwRG1TeWVPcjRqZ1F1RnF5ZlBRVTNvSmNZcEd4Z0lfM1pWaFhSOFhoOHR1RWRKZXR6VEYwN3c?oc=5",
+   "time": "2027-01-02T04:17:03Z"
   },
   {
-   "title": "비트코인 2027년 전망, 1만~14만달러…극단적 약세론 극복이 과제",
-   "source": "블록미디어",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBicTF6WDd6WkdndmhGOEQxTUxJRzBxMmwxUTVEOWdrTjZqTFB4dF9lQXJsLTlrcDRwMHVscVZZMFZuZXJRdEQtNFE2RkNvcnVGY3dUMXhnUFQ?oc=5",
-   "time": "2027-01-01T12:21:34Z"
+   "title": "이란 공격에 비트코인까지 '휘청'…4072억원 강제 청산",
+   "source": "한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oalE0MEZLcjlPSktNZmxBbi1NZXRqXzlRX0ZTSkdfY2t3RTR6OFlDRUxpXzNJY000NmZTVTh0OGZCeDBIZkZ4Ui1wTEZ1Q1lKclVoYnhSNmpLZw?oc=5",
+   "time": "2027-01-02T04:09:55Z"
   },
   {
-   "title": "미국 이더리움 현물 ETF, 하루새 1940만달러 순유출",
+   "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
+   "source": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WM3lreVR5LXNGNEpkV0ZIaDBkMWd4SVlZTjI4UGNfNUxpcmlDSzh2MlEyQmdMeXlTb0ZhVDJMRjd3X3NIU2xLaWJQSEo0SGhZWkh3Wjd4ZC13bnfSAWBBVV95cUxQTXZmcUxPY094by1POFRmbUIxMFAwc2szd193eUk1NXVCUEtqZjJVYXhMZC1KVUw4RHdBSUJlREx4MzFOcWI4T0d0LWpWR2RrdGp6TG9PemhWbnFabE9jN1I?oc=5",
+   "time": "2027-01-02T04:00:01Z"
+  },
+  {
+   "title": "[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세",
+   "source": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRVTVQdHdSdHhXMThwRy0tZU9fUGF2eUZCQUhyNHZqeHU0cThmRWtWQWY0dHJRM0ZnMXk2aDBPTTJjS3Vzc19YLTZMWFg3OGdqTkp0N3d0N1Y3aW_SAWBBVV95cUxONDV0eFNwYWZLdnRzRWZtajRVdGNEaEkwLWlpaV8wdFhwZV80RGFkRmQtRV9pTW1mZ3l0R2hYUTN3MTd6cnlhRVdob0ZRbkNHVmdzSTRwa05kbGRaZko1cnY?oc=5",
+   "time": "2027-01-02T03:56:09Z"
+  },
+  {
+   "title": "[2026결산③] 연내 입법 무산된 디지털자산법",
    "source": "디지털애셋",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YNXBLSW5mUWtTeGhyQklqdmZIUnhSUlNuWWVYVFNLbVJseHVMakxETjdZUU1OZ1NFR2JaV25Qb1pmd3hlQ3hKVVRoSG5laG4wM0xhV2E0RUZzdlNaeEIyOGVKSWtrOUNIU1d1cWVXY21oQQ?oc=5",
-   "time": "2027-01-01T12:06:00Z"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52YjBFcEhzeE9wTE0wdWVmOFBXS3dnb2Y1REttY0ZrdkZhTkw2bElGUjYxT2RnbGFvN05LamItY2RTaFZsMUdSUTdVX21wQndKd1J3NzNvallzeUNZZGNUQTdmMXBpYi1TRC1oLWMxOE04dw?oc=5",
+   "time": "2027-01-02T03:30:00Z"
   },
   {
-   "title": "4대 거래소 비트코인 김프 평균 '1.76%'",
-   "source": "디지털애셋",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsa1k3SnY4ZmpjS2tTZU1nNEpLMDJydHZVSWI4amt4cEhidkViOEMtcVpTSk9kTDZib2F0YzA2NmdjR1JyR3I2U3BwZTg5UlRQeVdwUUg0aGt1SVNHbXVlblNyd0VfQnV4X3V4bVA5cWw0UQ?oc=5",
-   "time": "2027-01-01T10:00:00Z"
-  },
-  {
-   "title": "2027년 추가 금리 인상 우려에 비트코인 5만 달러 아래 머물러",
-   "source": "Investing.com 한국어",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uTXR3UklnOTRIRlIyb1l4ZjJJR3FmeEVscjZ4cEVQS0hsZDdfVkp6UDdVZFlTNWtqX3ViaTlRRkhDZ0lwTlVINHExN2FzdlNFTDd3VjRWTEhScExScGVqNDJFcEZlQnl2X2FCLWl2VXVCcDQ?oc=5",
-   "time": "2027-01-01T08:52:00Z"
-  },
-  {
-   "title": "[차트분석] '5만달러' 비트코인, 상승세 이어갈까",
-   "source": "디지털애셋",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IMUpYSjVIbDlPcVBFY0dqY0dhZHNfSDVqYU9hdGJSNjluRG11c2hOR3pyanE3bDBNTktmNjYwZ3M3U3ZjNDVOZWxDckxaVGhReGx5Rk0tQmh1NTYycVAyd2ZiMzdXU0tMYW5wS3lXZnhVdw?oc=5",
-   "time": "2027-01-01T06:00:00Z"
-  },
-  {
-   "title": "비트코인 연계 블록체인, 4천300억원 상당 비트코인 해킹당해",
+   "title": "연말 겨우 반등한 비트코인이…해킹·이란 공습에 연초 급락",
    "source": "매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Sak5LZU5tdl9WOS1ISUpVSEk1cjFfaGwtSVF2RWVaV1BGOTYyNWdoTlZGZXNoVndhajdfZ0dzVUxBU1VXTVZwc2kxc1M0dXVpSlE?oc=5",
-   "time": "2027-01-01T03:22:30Z"
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUDd0clVDTVd6clRTbnNIcjN5X0lMaG9sMTNBUzFlR2J0TzhQZExSZ3ppS1d5QlFDN21tTGJpQjRldkUyTDctVW1iZ0NBWXhsSlE?oc=5",
+   "time": "2027-01-02T02:35:05Z"
   },
   {
-   "title": "비트코인, 2년 연속 하락은 처음…올해 6만~10만달러 전망 엇갈려",
-   "source": "JTBC",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BbTR1X2NXX216dHNuT29XZUxsbk15Y25aTnd0UnhVRDdMb3VxTmhWaUVHS1NHVzJNMkFwUmpnY2lpS09uWWx3cE9SNW1ySE05cHhTWQ?oc=5",
-   "time": "2027-01-01T03:17:00Z"
+   "title": "\"이란 공습에 비트코인 4% 급락\"…국제유가 7% 뛰었다",
+   "source": "뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wdWNINy1ualBRMDhmZ0dvUm82SXpPVlFzWHFCODFPOTFBbGJHM0tCTUE5UFFmRnBBNndrZWtYZmNHYWxqVUp3VXg1UGJZQ2UzdjJaWVBBanJCdWU4Ql9odtIBeEFVX3lxTE1uR29yRHpacWRWNFAtbUJmZnVnM1dKUkpCWGZNQlZpd015d3h4ellJN1B2Wm85ZTdNLU9aTU9TbFpuOXFZczdBMGd4YXpmeGxkM3ZQUWVjaWs3RU1HRkVSakgxdXRoaHhWb3FoSEZQRHZSWVg5aDlJQw?oc=5",
+   "time": "2027-01-02T02:10:16Z"
+  },
+  {
+   "title": "비트코인 4만7000달러 붕괴⋯미·이스라엘 공습에 이란 “보복 개시”(종합)",
+   "source": "블록미디어",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aUXk2RDc4Y0o1bG4wODNDdDl6dE13c2hjNnhlSTFhRmlac2MyenVjUEhGTVBwOUpDcWF4dmswOEVwNF9XOVl3a2RfS1BOYnc4UWc4SEtHdW8?oc=5",
+   "time": "2027-01-02T01:23:00Z"
   }
  ]
 }
